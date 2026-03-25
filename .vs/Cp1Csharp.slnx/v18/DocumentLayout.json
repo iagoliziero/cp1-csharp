@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\Cp1Csharp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23DB7504-263B-4A56-BF16-3A55E83E75F0}|Cp1Csharp\\Cp1Csharp.csproj|f:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\cp1csharp\\cp1csharp\\domain\\application\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DB7504-263B-4A56-BF16-3A55E83E75F0}|Cp1Csharp\\Cp1Csharp.csproj|solutionrelative:cp1csharp\\domain\\application\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DB7504-263B-4A56-BF16-3A55E83E75F0}|Cp1Csharp\\Cp1Csharp.csproj|f:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\cp1csharp\\cp1csharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DB7504-263B-4A56-BF16-3A55E83E75F0}|Cp1Csharp\\Cp1Csharp.csproj|solutionrelative:cp1csharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DB7504-263B-4A56-BF16-3A55E83E75F0}|Cp1Csharp\\Cp1Csharp.csproj|f:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\cp1csharp\\cp1csharp\\domain\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DB7504-263B-4A56-BF16-3A55E83E75F0}|Cp1Csharp\\Cp1Csharp.csproj|solutionrelative:cp1csharp\\domain\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DB7504-263B-4A56-BF16-3A55E83E75F0}|Cp1Csharp\\Cp1Csharp.csproj|f:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\cp1csharp\\cp1csharp\\domain\\infrastructure\\persistence\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DB7504-263B-4A56-BF16-3A55E83E75F0}|Cp1Csharp\\Cp1Csharp.csproj|solutionrelative:cp1csharp\\domain\\infrastructure\\persistence\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DB7504-263B-4A56-BF16-3A55E83E75F0}|Cp1Csharp\\Cp1Csharp.csproj|f:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\cp1csharp\\cp1csharp\\cp1csharp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{23DB7504-263B-4A56-BF16-3A55E83E75F0}|Cp1Csharp\\Cp1Csharp.csproj|solutionrelative:cp1csharp\\cp1csharp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DB7504-263B-4A56-BF16-3A55E83E75F0}|Cp1Csharp\\Cp1Csharp.csproj|f:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\cp1csharp\\cp1csharp\\domain\\interfaces\\iprodutorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DB7504-263B-4A56-BF16-3A55E83E75F0}|Cp1Csharp\\Cp1Csharp.csproj|solutionrelative:cp1csharp\\domain\\interfaces\\iprodutorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutoService.cs",
+              "DocumentMoniker": "F:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\Cp1Csharp\\Cp1Csharp\\Domain\\Application\\Services\\ProdutoService.cs",
+              "RelativeDocumentMoniker": "Cp1Csharp\\Domain\\Application\\Services\\ProdutoService.cs",
+              "ToolTip": "F:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\Cp1Csharp\\Cp1Csharp\\Domain\\Application\\Services\\ProdutoService.cs",
+              "RelativeToolTip": "Cp1Csharp\\Domain\\Application\\Services\\ProdutoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAtwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T00:09:52.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProdutoRepository.cs",
+              "DocumentMoniker": "F:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\Cp1Csharp\\Cp1Csharp\\Domain\\Interfaces\\IProdutoRepository.cs",
+              "RelativeDocumentMoniker": "Cp1Csharp\\Domain\\Interfaces\\IProdutoRepository.cs",
+              "ToolTip": "F:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\Cp1Csharp\\Cp1Csharp\\Domain\\Interfaces\\IProdutoRepository.cs",
+              "RelativeToolTip": "Cp1Csharp\\Domain\\Interfaces\\IProdutoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T23:59:56.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cp1Csharp",
+              "DocumentMoniker": "F:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\Cp1Csharp\\Cp1Csharp\\Cp1Csharp.csproj",
+              "RelativeDocumentMoniker": "Cp1Csharp\\Cp1Csharp.csproj",
+              "ToolTip": "F:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\Cp1Csharp\\Cp1Csharp\\Cp1Csharp.csproj",
+              "RelativeToolTip": "Cp1Csharp\\Cp1Csharp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-24T23:58:59.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProdutoRepository.cs",
+              "DocumentMoniker": "F:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\Cp1Csharp\\Cp1Csharp\\Domain\\Infrastructure\\Persistence\\ProdutoRepository.cs",
+              "RelativeDocumentMoniker": "Cp1Csharp\\Domain\\Infrastructure\\Persistence\\ProdutoRepository.cs",
+              "ToolTip": "F:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\Cp1Csharp\\Cp1Csharp\\Domain\\Infrastructure\\Persistence\\ProdutoRepository.cs",
+              "RelativeToolTip": "Cp1Csharp\\Domain\\Infrastructure\\Persistence\\ProdutoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T23:57:20.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "F:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\Cp1Csharp\\Cp1Csharp\\Domain\\Entities\\Produto.cs",
+              "RelativeDocumentMoniker": "Cp1Csharp\\Domain\\Entities\\Produto.cs",
+              "ToolTip": "F:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\Cp1Csharp\\Cp1Csharp\\Domain\\Entities\\Produto.cs",
+              "RelativeToolTip": "Cp1Csharp\\Domain\\Entities\\Produto.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA8wAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T23:45:18.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\Cp1Csharp\\Cp1Csharp\\Program.cs",
+              "RelativeDocumentMoniker": "Cp1Csharp\\Program.cs",
+              "ToolTip": "F:\\projetos\\estudos\\fiap\\.net\\modificadores-etc\\Cp1Csharp\\Cp1Csharp\\Program.cs",
+              "RelativeToolTip": "Cp1Csharp\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T23:41:27.872Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
